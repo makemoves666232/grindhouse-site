@@ -118,6 +118,8 @@ body{padding-bottom:78px}
 .prose ol li::marker{color:var(--moss);font-weight:700}
 .prose a:not(.btn),.about p a,.faq p a,.pricing p a{text-underline-offset:.18em;text-decoration-thickness:1.5px}
 .form,.form label,.form input,.form select,.form textarea,.two-col>*{min-width:0}
+@media (max-width:860px){.form input,.form select,.form textarea{font-size:16px}}
+@media (max-width:380px){.price-card{padding:18px}.price{gap:8px;font-size:2.65rem}}
 @media (max-width:440px){.sticky-call{gap:8px;padding-inline:8px}.sticky-call .btn{padding:12px 7px;flex:1;font-size:.92rem}.contact-list a{overflow-wrap:anywhere}}
 .prose ul{padding-left:1.2em;color:var(--muted)}
 .prose li{margin:.4em 0}
