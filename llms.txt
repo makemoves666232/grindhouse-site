@@ -1,29 +1,30 @@
 # StumpsRx
-> Stump grinding and tree service for Pensacola, Pensacola Beach, Gulf Breeze, Navarre, Milton, Pace, and nearby Gulf Coast communities.
 
-Business name: StumpsRx
-Primary service: stump grinding below grade, with stump removal, tree removal, tree trimming, land clearing, and storm cleanup.
-Phone: +1-949-870-0649
-Website: https://stumpsrx.com/
-Service model: service-area business. Customers are served at their properties.
-Typical stump pricing: most stumps are $200 to $400. The exact price depends on diameter, roots, access, and stump count.
-Google Business Profile: https://www.google.com/maps/search/?api=1&query=StumpsRx&query_place_id=ChIJ7YGURRvFFSkR9-oWx7oaCKw
+> Stumps Rx LLC provides stump grinding and tree service at customers’ properties in Pensacola, Florida and nearby Gulf Coast communities.
 
-## Key pages
-- https://stumpsrx.com/
-- https://stumpsrx.com/service-area.html
-- https://stumpsrx.com/services/stump-grinding.html
-- https://stumpsrx.com/services/tree-removal.html
-- https://stumpsrx.com/services/tree-trimming.html
-- https://stumpsrx.com/services/land-clearing.html
-- https://stumpsrx.com/services/storm-cleanup.html
-- https://stumpsrx.com/locations/pensacola.html
-- https://stumpsrx.com/locations/pensacola-beach.html
-- https://stumpsrx.com/locations/gulf-breeze.html
-- https://stumpsrx.com/locations/milton.html
-- https://stumpsrx.com/locations/pace.html
-- https://stumpsrx.com/locations/navarre.html
-- https://stumpsrx.com/locations/perdido-key.html
+Call or text (949) 870-0649 daily from 6 AM to 8 PM Central. Send a stump photo, the width at ground level and a view of the equipment route for a free quote. Email mikefunds2@gmail.com.
 
-## Note
-llms.txt is an optional emerging convention. It is not a Google ranking factor and does not replace robots.txt.
+## Prices and services
+
+- [Stump grinding cost and measurements](https://stumpsrx.com/services/stump-grinding.html) — Most stumps cost $200 to $400 each. Root spread, access, depth, stump count and chip cleanup affect the quote. Grinding leaves deeper roots in place.
+- [Budget for multiple stumps](https://stumpsrx.com/#pricing) — Rough planning range, subject to an exact quote.
+- [Tree removal](https://stumpsrx.com/services/tree-removal.html) — Standing trees, access and wood removal. Confirm stump grinding separately.
+- [Tree trimming](https://stumpsrx.com/services/tree-trimming.html) — Clearance, pruning and brush cleanup.
+- [Land clearing](https://stumpsrx.com/services/land-clearing.html) — Brush, overgrown lots and fence lines.
+- [Storm cleanup](https://stumpsrx.com/services/storm-cleanup.html) — Fallen trees, blocked entrances and haul-off.
+
+## Locations
+
+- [Service area](https://stumpsrx.com/service-area.html) — About 50 miles from Pensacola Beach. Call to confirm properties at the edge of the service area.
+- [Pensacola](https://stumpsrx.com/locations/pensacola.html)
+- [Pensacola Beach](https://stumpsrx.com/locations/pensacola-beach.html)
+- [Gulf Breeze](https://stumpsrx.com/locations/gulf-breeze.html)
+- [Milton](https://stumpsrx.com/locations/milton.html)
+- [Pace](https://stumpsrx.com/locations/pace.html)
+- [Navarre](https://stumpsrx.com/locations/navarre.html)
+- [Perdido Key](https://stumpsrx.com/locations/perdido-key.html)
+
+## Contact
+
+- [StumpsRx quote form](https://stumpsrx.com/#quote)
+- [Google Business Profile](https://www.google.com/maps/search/?api=1&query=StumpsRx&query_place_id=ChIJ7YGURRvFFSkR9-oWx7oaCKw)

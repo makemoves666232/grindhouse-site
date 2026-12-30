@@ -356,6 +356,64 @@
     });
   }
 
+  function navigation() {
+    var menu = document.querySelector('.mobile-menu');
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a');
+      if (menu && menu.open && (link || !menu.contains(event.target))) { menu.open = false; }
+      if (link && (link.protocol === 'tel:' || link.protocol === 'sms:')) {
+        pushEvent('contact_click', {
+          method: link.protocol === 'tel:' ? 'phone' : 'text',
+          page: window.location.pathname
+        });
+      }
+    });
+    if (menu) {
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && menu.open) {
+          menu.open = false;
+          menu.querySelector('summary').focus();
+        }
+      });
+      menu.addEventListener('focusout', function (event) {
+        if (event.relatedTarget && !menu.contains(event.relatedTarget)) { menu.open = false; }
+      });
+    }
+  }
+
+  function budgetTool() {
+    var tool = document.getElementById('stump-budget');
+    var form = document.getElementById('quote');
+    if (!tool || !form) { return; }
+    var count = document.getElementById('stump-count');
+    var label = document.getElementById('budget-label');
+    var range = document.getElementById('budget-range');
+    var stumps = form.elements.stumps;
+    var service = form.elements.service;
+    var changed = !stumps.value && service.value === 'Stump grinding';
+
+    function price(value) { return '$' + value.toLocaleString('en-US'); }
+    function update() {
+      var n = Number(count.value);
+      label.textContent = n ? 'Rough budget for ' + n + (n === 1 ? ' stump' : ' stumps') : 'Larger jobs';
+      range.value = n ? price(200 * n) + ' to ' + price(400 * n) : 'Ask for a group quote';
+    }
+    count.addEventListener('change', function () { changed = true; update(); });
+    stumps.addEventListener('input', function () { changed = false; });
+    service.addEventListener('change', function () { changed = false; });
+    document.querySelector('[data-budget-quote]').addEventListener('click', function () {
+      if (changed) {
+        service.value = 'Stump grinding';
+        stumps.value = count.value;
+      }
+    });
+    document.querySelector('[data-trade]').addEventListener('click', function () {
+      service.value = 'Subcontract work';
+    });
+    update();
+    tool.hidden = false;
+  }
+
   function start() {
     try {
       var data = attribution();
@@ -366,6 +424,8 @@
       }
       if (/\/thanks(\.html)?$/.test(window.location.pathname)) { thanksPage(); }
       window.addEventListener('pageshow', onPageShow);
+      navigation();
+      budgetTool();
     } catch (e) {}
   }
 
