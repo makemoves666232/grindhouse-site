@@ -3,32 +3,54 @@
   'use strict';
   const tools = document.querySelector('.tools');
   if (tools) {
-    const entries = Array.from(document.querySelectorAll('.entry-grid [data-topic]'));
+    const entries = Array.from(document.querySelectorAll('.library [data-topic]'));
     const buttons = Array.from(tools.querySelectorAll('[data-filter]'));
     const input = document.getElementById('find-entry');
     const count = document.getElementById('matches');
     const empty = document.getElementById('empty-results');
-    let topic = '';
+    const notes = document.getElementById('field-notes');
+    const jump = document.getElementById('note-link');
+    const back = document.querySelector('.back-filters');
+    const slug = town => town.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    const townFromUrl = () => {
+      if (!notes) return '';
+      const town = new URLSearchParams(location.search).get('town');
+      return buttons.find(button => slug(button.dataset.filter) === town)?.dataset.filter || '';
+    };
+    let topic = townFromUrl();
+    const choose = next => {
+      topic = next;
+      if (notes) {
+        const url = new URL(location.href);
+        if (next) url.searchParams.set('town', slug(next));
+        else url.searchParams.delete('town');
+        if (url.hash && url.hash !== '#browse') url.hash = 'browse';
+        history.replaceState(history.state, '', url);
+      }
+      refresh();
+    };
     const refresh = () => {
       const words = input.value.toLowerCase().trim().split(/\s+/);
       let visible = 0;
       for (const card of entries) {
-        const text = card.textContent.toLowerCase();
+        const text = [card.dataset.topic, card.textContent, card.querySelector('img')?.alt].join(' ').toLowerCase();
         card.hidden = Boolean(topic && card.dataset.topic !== topic) || !words.every(word => text.includes(word));
         if (!card.hidden) visible++;
       }
-      count.textContent = visible + ' of ' + entries.length + (location.pathname.startsWith('/projects/') ? ' projects' : ' guides');
+      count.textContent = visible + ' of ' + entries.length + (notes ? ' projects' : ' guides');
+      if (notes) {
+        notes.hidden = jump.hidden = !notes.querySelector('.work-note:not([hidden])');
+        back.hidden = visible < 4;
+      }
       empty.hidden = visible > 0;
       for (const button of buttons) button.setAttribute('aria-pressed', String(topic === button.dataset.filter));
     };
-    buttons.forEach(button => button.addEventListener('click', () => {
-      topic = button.dataset.filter;
-      refresh();
-    }));
+    buttons.forEach(button => button.addEventListener('click', () => choose(button.dataset.filter)));
+    window.addEventListener('pageshow', () => { topic = townFromUrl(); refresh(); });
     input.addEventListener('input', refresh);
     empty.querySelector('button').addEventListener('click', () => {
-      input.value = topic = '';
-      refresh();
+      input.value = '';
+      choose('');
       input.focus();
     });
     refresh();
