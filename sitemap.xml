@@ -1,60 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://stumpsrx.com/</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/gulf-breeze-stump-grinder-by-path.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/milton-stump-grinding-wood-fence.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/pensacola-grinder-chain-link-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/service-area.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-stump-grinder-gate-clearance.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/pensacola.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/pensacola-grinder-chain-link-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/pensacola-beach.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/gulf-breeze-wooden-side-gate.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/gulf-breeze.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/gulf-breeze-bed-base.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/milton.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/milton-stump-grinding-wood-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/pace.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pace-upturned-stump-root-plate.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/navarre.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-exposed-pine.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/perdido-key.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-pool-deck-tree-clearance.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/services/stump-grinding.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fence-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/gulf-breeze-stump-grinder-by-path.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/stump-grinding-wood-chips.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/services/tree-removal.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/jobs/milton-stump-grinding-wood-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/services/tree-trimming.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-pool-deck-tree-clearance.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/services/land-clearing.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-brush.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/services/storm-cleanup.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fallen-tree-blocking-access.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/privacy.html</loc>
@@ -63,193 +117,500 @@
   <url>
     <loc>https://stumpsrx.com/learning-center/</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-grinding-by-pines.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-at-rail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://stumpsrx.com/learning-center/stump-grinding-quote-photos.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-stump-root-spread.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/fort-walton-beach-stump-by-fence.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pace-upturned-stump-root-plate.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grapple-lifting-roots.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/gulf-breeze-wooden-side-gate.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-side-yard-ac-clearance.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fallen-tree-blocking-access.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-pool-deck-tree-clearance.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/grass-after-stump-grinding.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-ground-finish.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/rent-or-hire-stump-grinder.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-gate.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/how-long-stump-grinding-takes.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-grinding-by-pines.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/wood-chips-after-stump-grinding.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-ground-fence-line.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/fence-over-a-stump.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-cut-stump.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/stump-grinding-depth.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/fort-walton-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/hurricane-stump-removal.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-root-ball.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/tree-roots-and-foundations.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/fort-walton-stump.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/palm-stump-removal.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/florida-stump-removal-insurance.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-screened-patio.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/learning-center/tree-stumps-and-termites.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-hollow-wood.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-chain-link.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fence-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-cut-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-hollow-wood.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-fence.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-ground-fence-line.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/milton-three-stumps.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-gate.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-limbs-at-fence.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-brush.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-open-ground.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/navarre-seven-stumps.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-root-ball.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-storm-debris.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-lifted-roots.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-grinding-by-pines.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-ground-finish.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/fort-walton-beach-shed.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/fort-walton-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/fort-walton-fence.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-screen-enclosure.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-screened-patio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-leaning-trunk.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-steel-post-inside-tupelo.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-post-in-wood.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-wire-in-bark.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-at-rail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-uprooted-oak-brick-column.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-oak-cutting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-oak-leveled.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-grinding-and-surface-roots.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-root-clearing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-exposed-lateral-roots.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-lifted-sidewalk-fence-roots.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-high-root-grinding.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-tight-backyard-doorway.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-backyard-flare.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-ground-surface.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-new-fence-backyard-corner.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fence-corner-grind.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-wire-fence-two-visits.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinding-slope.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-mesh-root.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-stumps-pipes-house-corner.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-low-base.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-bucket-and-chips.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-three-stumps-bent-mesh.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-mesh-cutter.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fence-soil.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-east-corner-stumps.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-two-bases.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-three-stumps-debris-access.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-tangled-root-plate.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-ground-chips.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-wire-inside-backyard-stump.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-wire-through-tree.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-mesh-under-split.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-shed-double-gate-access.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-guard.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-upright-root-plate.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-upright-roots.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-forked-tree-fence-corners.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-machine-at-corner.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-bed-after-work.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-three-stumps-tangled-chain-link.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-roots-at-dusk.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-small-cut.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-low-stump-in-turf.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-low-cut.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-and-grass.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-fallen-trunk-fence-rail.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-loader-limbs.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-tracked-grinder-long-roots.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-narrow-strip.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-tracked-grinder.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-uprooted-base-grapple.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grapple-cut.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-cut-head-at-ground-level.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-cut-face.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-ground.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-backyard-daylight-return.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-brush-cutter.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-chips-pile.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/pensacola-log-and-root-flare.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-loose-log.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/milton-two-stumps-attached-fence.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-brush-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-fence-approach.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/navarre-heaved-pine-picket-fence.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-exposed-pine.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/navarre-long-roots.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/gonzalez-chain-link-in-uprooted-base.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/gonzalez-ground-edge.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/gulf-breeze-stump-in-planter-bed.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/gulf-breeze-bed-base.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/milton-root-clump-chip-cleanup.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-loader-soil.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/fort-walton-beach-lifted-ground.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/fort-walton-raised-soil.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://stumpsrx.com/projects/panama-city-root-mass-behind-fence-panel.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/panama-city-upturned-base.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/panama-city-ground-strip.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://stumpsrx.com/projects/pensacola-stump-grinding-wooden-gate.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-stump-grinder-gate-clearance.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-stump-wooden-gatepost.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-soil-after-fence-grinding.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://stumpsrx.com/projects/pensacola-uprooted-stump-curb.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-loader-uprooted-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-tipped-root-plate-soil.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grinder-exposed-root-ball.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://stumpsrx.com/projects/pensacola-lawn-stump-chain-link-gate.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-grass-covered-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-cutter-wheel-lawn-stump.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-chain-link-loose-mesh.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
