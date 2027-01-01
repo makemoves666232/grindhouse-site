@@ -43,7 +43,13 @@
   </url>
   <url>
     <loc>https://stumpsrx.com/locations/milton.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-golf-course-stump-grinding-estimate.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-uprooted-tree-assessment.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://stumpsrx.com/img/jobs/milton-stump-grinding-wood-fence.webp</image:loc>
     </image:image>
@@ -73,6 +79,12 @@
     <loc>https://stumpsrx.com/services/stump-grinding.html</loc>
     <lastmod>2027-01-01</lastmod>
     <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-tree-removal-stump-grinder-and-roots.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-stump-grinding-wood-chips.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://stumpsrx.com/img/field/pensacola-fence-stump.webp</image:loc>
     </image:image>
     <image:image>
@@ -85,6 +97,18 @@
   <url>
     <loc>https://stumpsrx.com/services/tree-removal.html</loc>
     <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-tree-removal-climber-and-rigging.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-fence-line-tree-removal-assessment.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-tree-removal-stump-grinder-and-roots.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/pensacola-stump-grinding-wood-chips.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://stumpsrx.com/img/jobs/milton-stump-grinding-wood-fence.webp</image:loc>
     </image:image>
@@ -108,6 +132,9 @@
     <lastmod>2027-01-01</lastmod>
     <image:image>
       <image:loc>https://stumpsrx.com/img/field/pensacola-fallen-tree-blocking-access.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://stumpsrx.com/img/field/milton-uprooted-tree-assessment.webp</image:loc>
     </image:image>
   </url>
   <url>
