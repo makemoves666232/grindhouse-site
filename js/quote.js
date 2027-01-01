@@ -4,8 +4,8 @@
    - On a valid submit: sends the request to the email service and to the CRM, tells Tag
      Manager, sets a one-time flag, and takes the visitor to our own /thanks.html.
    - On /thanks.html: tells Tag Manager once, only if this browser just sent the form.
-   If neither copy is confirmed, or anything here breaks, the normal form post goes ahead,
-   so a request is never lost to a script problem. Storage steps may fail quietly. */
+   On an unconfirmed request, keep the visitor’s details and offer the normal form post,
+   call and text. The normal form still works without JavaScript. */
 (function () {
   'use strict';
 
@@ -275,7 +275,7 @@
         form.srxSentAt = now;
         sendToCrmBlind(form, data);
         stripTracking(form);
-        if (!field(form, '_honey')) { markSent(form, data, now); }
+        /* No success event until a delivery service actually acknowledges the request. */
         return;
       }
 
@@ -285,6 +285,8 @@
       if (form.srxBusy) { return; }
       took = true;
       form.srxBusy = true;
+      var notice = form.querySelector('.quote-warning');
+      if (notice) { notice.remove(); }
       setBusy(form, true);
 
       if (field(form, '_honey')) { leaving = true; window.location.assign('/thanks.html'); return; }
@@ -304,14 +306,26 @@
         window.location.assign(stored ? '/thanks.html' : '/thanks.html#sent');
       }
       function fallBack() {
-        /* Neither copy was confirmed: hand over to the normal form post so the request is not lost. */
+        /* A timeout can also mean the reply was lost. Keep details for a deliberate retry. */
         if (leaving) { return; }
-        leaving = true;
-        markSent(form, data, now);
         setBusy(form, false);
         form.srxBusy = false;
-        stripTracking(form);
-        HTMLFormElement.prototype.submit.call(form);
+        var box = document.createElement('div');
+        box.className = 'quote-warning';
+        box.setAttribute('role', 'alert');
+        box.tabIndex = -1;
+        box.innerHTML = '<strong>We couldn’t confirm your request.</strong>' +
+          '<p>Your details are still here. <a href="tel:+19498700649">Call (949) 870-0649</a> or ' +
+          '<a href="sms:+19498700649">text us</a> to check, or try the backup form.</p>' +
+          '<button class="btn btn-sm" type="button">Try backup form</button>';
+        box.querySelector('button').addEventListener('click', function () {
+          if (form.srxBusy || !form.reportValidity() || field(form, '_honey')) { return; }
+          form.srxBusy = true;
+          stripTracking(form);
+          HTMLFormElement.prototype.submit.call(form);
+        });
+        form.insertBefore(box, form.querySelector('button[type="submit"]'));
+        box.focus();
       }
 
       emailJob.then(function (emailResult) {
@@ -356,12 +370,21 @@
     });
   }
 
+  /* The existing Google tag handles calls. Only send a text tap, never message contents. */
+  function recordText(source) {
+    function gtag() { window.dataLayer.push(arguments); }
+    window.dataLayer = window.dataLayer || [];
+    gtag('event', 'sms_click', { send_to: 'G-J63KZJ95QN', contact_source: source });
+  }
+
   function navigation() {
+    document.addEventListener('srx:draft-open', function () { recordText('photo_guide'); });
     var menu = document.querySelector('.mobile-menu');
     document.addEventListener('click', function (event) {
       var link = event.target.closest('a');
       if (menu && menu.open && (link || !menu.contains(event.target))) { menu.open = false; }
       if (link && (link.protocol === 'tel:' || link.protocol === 'sms:')) {
+        if (link.protocol === 'sms:') { recordText('text_link'); }
         pushEvent('contact_click', {
           method: link.protocol === 'tel:' ? 'phone' : 'text',
           page: window.location.pathname

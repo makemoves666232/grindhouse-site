@@ -92,3 +92,59 @@
     if (event.target === viewer && !viewer.matches(':hover')) viewer.close();
   });
 })();
+
+/* The quote checklist stays in the browser. Keep the draft out of links and analytics. */
+(function () {
+  'use strict';
+  const panel = document.querySelector('.draft');
+  if (!panel) return;
+  const get = name => panel.querySelector('#draft-' + name);
+  const preview = get('preview');
+  const feedback = panel.querySelector('.draft-feedback');
+  const inputs = [...panel.querySelectorAll('input,select')];
+  const value = name => get(name).validity.valid ? get(name).value.trim() : '';
+
+  function refresh() {
+    const town = value('town');
+    const count = Number(value('count'));
+    const parts = ['Hi StumpsRx, could I get a stump grinding quote' + (town ? ' in ' + town : '') + '?'];
+    if (count) parts.push(count === 1 ? '1 stump.' : count + ' stumps.');
+    if (value('base')) parts.push('Widest base: ' + value('base') + ' inches.');
+    if (value('gate')) parts.push('Narrowest opening: ' + value('gate') + ' inches.');
+    if (value('use')) parts.push('Plan: ' + value('use').toLowerCase() + '.');
+    if (value('chips')) parts.push('Chips: ' + value('chips').toLowerCase() + '.');
+    preview.value = parts.join(' ');
+    feedback.textContent = '';
+  }
+  function ready() {
+    const invalid = inputs.find(el => !el.validity.valid);
+    if (invalid) invalid.reportValidity();
+    return !invalid;
+  }
+  panel.addEventListener('input', refresh);
+  panel.addEventListener('change', refresh);
+  get('copy').addEventListener('click', async () => {
+    if (!ready()) return;
+    try {
+      await navigator.clipboard.writeText(preview.value);
+      feedback.textContent = 'Message copied. Paste it into a text or the quote form.';
+    } catch {
+      preview.focus();
+      preview.select();
+      feedback.textContent = 'Message selected. Use Copy on your device.';
+    }
+  });
+  get('open').addEventListener('click', () => {
+    if (!ready()) return;
+    const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const separator = apple ? '&' : '?';
+    feedback.textContent = 'If your app opens without the message, use Copy message.';
+    document.dispatchEvent(new Event('srx:draft-open'));
+    window.location.href = 'sms:+19498700649' + separator + 'body=' + encodeURIComponent(preview.value);
+  });
+  window.addEventListener('pageshow', refresh);
+  refresh();
+  document.querySelector('.draft-example').hidden = true;
+  panel.hidden = false;
+})();

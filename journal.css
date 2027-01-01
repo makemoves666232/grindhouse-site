@@ -151,3 +151,19 @@ body:has(#viewer[open]){overflow:hidden}
  .enlarged img{height:60dvh}
 }
 @media (prefers-reduced-motion:reduce){.entry a:hover img{transform:none}}
+
+/* The photo guide doubles as an optional, on-device quote checklist. */
+.draft{padding:clamp(16px,4vw,30px);background:#fff;border:1px solid var(--sand-2);border-top:5px solid var(--accent);border-radius:14px;margin-bottom:20px}
+.draft fieldset{border:0;margin:0 0 18px;padding:0;min-width:0}
+.draft legend{font:600 1.42rem/1.2 var(--h);padding:0;margin-bottom:20px}
+.draft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,226px),1fr));gap:16px}
+.draft label{display:grid;min-width:0;gap:6px;font-size:1rem;font-weight:700;line-height:1.4}
+.draft input,.draft select,.draft textarea{min-width:0;max-width:100%;width:100%;border:1px solid #87958a;border-radius:8px;background:#fff;color:var(--ink);font:400 1rem/1.45 var(--b);padding:12px}
+.draft textarea{resize:vertical;background:#f3f5ee}
+.draft :focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+.draft-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.draft-actions button{flex:1 1 190px}
+#draft-copy{color:var(--forest);border-color:var(--forest);background:white}
+.draft-hint,.draft-feedback{font-size:1rem;line-height:1.5;margin-bottom:0}
+.draft-feedback:not(:empty){font-weight:700;color:var(--moss);margin-bottom:12px}
+@media print{.draft button,.draft-feedback,.draft-hint{display:none}.draft{break-inside:avoid}}

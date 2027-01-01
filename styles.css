@@ -168,3 +168,8 @@ body{padding-bottom:78px}
   .hero::after{background:linear-gradient(105deg,#0e1611ee,#0e1611aa)}
   .hero h1,.page-hero h1{font-size:clamp(1.9rem,8vw,2.6rem)}
 }
+
+.quote-warning{background:#fff4dc;border-left:4px solid var(--accent-2);padding:16px;color:var(--ink)}
+.quote-warning:focus{outline:2px solid var(--forest);outline-offset:3px}
+.quote-warning p{margin:.4em 0 .75em}
+.quote-warning button{background:var(--forest);color:white}
